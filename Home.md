@@ -5,19 +5,19 @@ Welcome to the ProxyR documentation wiki! This comprehensive guide will help you
 ## Quick Navigation
 
 ### Getting Started
-- [[getting-started|Getting Started]]
-- [[configuration|Configuration]]
-- [[examples|Examples & Quick Start]]
+- [[Getting Started|getting-started]]
+- [[Configuration|configuration]]
+- [[Examples & Quick Start|examples]]
 
 ### Core Documentation
-- [[database-setup|Database Setup]]
-- [[naming-conventions|Naming Conventions]]
-- [[query-parameters|Query Parameters]]
+- [[Database Setup|database-setup]]
+- [[Naming Conventions|naming-conventions]]
+- [[Query Parameters|query-parameters]]
 
 ### Advanced Topics
-- [[security|Security Best Practices]]
-- [[examples|Example Implementations]]
-- [[troubleshooting|Troubleshooting Guide]]
+- [[Security Best Practices|security]]
+- [[Example Implementations|examples]]
+- [[Troubleshooting Guide|troubleshooting]]
 
 ### Additional Resources
 - [[FAQ]]
