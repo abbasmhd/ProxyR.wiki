@@ -12,7 +12,6 @@ Welcome to the ProxyR documentation wiki! This comprehensive guide will help you
 ### Core Documentation
 - [[database-setup|Database Setup]]
 - [[naming-conventions|Naming Conventions]]
-- [[configuration|Configuration Guide]]
 - [[query-parameters|Query Parameters]]
 
 ### Advanced Topics
@@ -22,8 +21,8 @@ Welcome to the ProxyR documentation wiki! This comprehensive guide will help you
 
 ### Additional Resources
 - [[FAQ]]
-- [[Contributing Guide]]
-- [[Release Notes]]
+- [[Contributing Guide]] (Coming Soon)
+- [[Release Notes]] (Coming Soon)
 
 ---
 ### Last Updated
