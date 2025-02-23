@@ -20,7 +20,7 @@ Welcome to the ProxyR documentation wiki! This comprehensive guide will help you
 - [[Troubleshooting Guide|troubleshooting]]
 
 ### Additional Resources
-- [[FAQ]]
+- [[FAQ]] (Coming Soon)
 - [[Contributing Guide]] (Coming Soon)
 - [[Release Notes]] (Coming Soon)
 
